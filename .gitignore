@@ -1,0 +1,76 @@
+# =====================
+# Go build artifacts
+# =====================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+bin/
+build/
+
+# =====================
+# Go workspace
+# =====================
+go.work
+go.work.sum
+
+# =====================
+# Environment files
+# =====================
+.env
+.env.*
+!.env.example
+
+# =====================
+# Config secrets
+# =====================
+config/*.yaml
+config/*.yml
+config/*.json
+!config/*.example.*
+
+# =====================
+# Logs
+# =====================
+*.log
+logs/
+tmp/
+
+# =====================
+# OS generated
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Editor / IDE
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================
+# Test coverage
+# =====================
+coverage.out
+
+# =====================
+# Database
+# =====================
+*.db
+*.sqlite
+*.sqlite3
+
+# =====================
+# Docker
+# =====================
+docker-compose.override.yml
+
+# =====================
+# Vendor (if not using)
+# =====================
+vendor/
